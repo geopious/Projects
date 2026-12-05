@@ -1,1 +1,8 @@
+CAB202 – Embedded Simon Memory Game
+Project Overview
 
+Developed an interactive Simon memory game on the QUTy microcontroller platform using embedded C programming and low-level hardware interfacing. The game generates pseudo-random sequences of tones and LED patterns that the user must reproduce using physical pushbuttons or UART serial input.
+
+The project involved implementing game logic, pseudo-random sequence generation using a Linear-Feedback Shift Register (LFSR), and real-time control of the buzzer and 7-segment displays. Additional functionality included adjustable playback speeds, dynamic tone frequency control, UART communication, score tracking and a high-score table.
+
+Key Areas: Embedded Systems · C Programming · Microcontrollers · UART Communication · Digital Systems · Hardware Interfacing · State Machines · Pseudo-Random Number Generation
