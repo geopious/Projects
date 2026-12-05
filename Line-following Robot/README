@@ -1,1 +1,8 @@
+EGB220 – Autonomous Line & Light Following Robot
+Project Overview
 
+A mechatronics design challenge focused on designing and developing an autonomous mobile robot capable of navigating a track while responding to environmental cues. The system integrates a line-following mobile platform with a light-tracking payload that detects an infrared target and directs a laser towards it.
+
+The challenge involves implementing autonomous navigation, sensor integration, motor control and obstacle interaction, including speed adjustment, path selection and obstacle avoidance. The project combines mechanical design, electronics, PCB development and embedded software to create a fully integrated robotic system.
+
+Key Areas: Robotics · Mechatronics · Embedded Systems · Electronics · PCB Design · Sensor Integration · Motor Control · CAD
